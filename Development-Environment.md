@@ -1,5 +1,3 @@
-## Development Environment
-
 ### Windows
 
 1. Install [Chocolatey](https://chocolatey.org)
