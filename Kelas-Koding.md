@@ -28,7 +28,7 @@ sudo xcode-select --install
 1. Install [Homebrew](https://brew.sh/)
 1. Install `build-essential`
 
-```
+```bash
 sudo apt update
 sudo apt install build-essential
 ```
@@ -37,4 +37,22 @@ sudo apt install build-essential
 
 1. Install [Git](https://git-scm.com/downloads)
 1. Install [Visual Studio Code](https://code.visualstudio.com)
-1. Install [asdf](https://asdf-vm.com)
+1. Install [asdf](https://asdf-vm.com) using Homebrew
+   ```bash
+   brew install asdf
+   ```
+1. Install [asdf-nodejs](https://github.com/asdf-vm/asdf-nodejs)
+   ```bash
+   asdf plugin add nodejs
+   ```
+1. Install `asdf-python` compile requirements
+   ```bash
+   sudo apt-get update
+   sudo apt-get install make build-essential libssl-dev zlib1g-dev libbz2-dev \ 
+   libreadline-dev libsqlite3-dev wget curl llvm libncursesw5-dev xz-utils tk-dev \
+   libxml2-dev libxmlsec1-dev libffi-dev liblzma-dev
+   ```
+1. Install [asdf-python](https://github.com/danhper/asdf-python) plugin
+   ```
+   asdf plugin add python
+   ```
