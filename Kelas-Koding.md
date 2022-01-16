@@ -37,3 +37,4 @@ sudo apt install build-essential
 
 1. Install [Git](https://git-scm.com/downloads)
 1. Install [Visual Studio Code](https://code.visualstudio.com)
+1. Install [asdf](https://asdf-vm.com)
