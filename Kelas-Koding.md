@@ -9,7 +9,6 @@
 1. Install zsh dan [Oh My Zsh](https://ohmyz.sh) opsional tapi sangat direkomendasikan
 1. Install [Windows Terminal](https://www.microsoft.com/en-us/p/windows-terminal/9n0dx20hk701#activetab=pivot:overviewtab)
 1. Install [Homebrew](https://brew.sh/) di Ubuntu (WSL2)
-1. Install [Git](https://git-scm.com/downloads)
 
 ### MacOS
 
@@ -36,4 +35,5 @@ sudo apt install build-essential
 
 ### General
 
+1. Install [Git](https://git-scm.com/downloads)
 1. Install [Visual Studio Code](https://code.visualstudio.com)
