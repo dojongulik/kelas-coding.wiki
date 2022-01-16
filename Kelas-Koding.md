@@ -35,6 +35,8 @@ sudo apt install build-essential
 
 ### General
 
+Berikut adalah beberapa software atau tools tambahan yang perlu di install di komputer. Untuk pengguna Windows, install semua tools berikut didalam sesi WSL2 menggunakan Windows Terminal. Untuk pengguna MacOS dan Linux, jalankan semua perintah ini di sesi terminal seperti biasa.
+
 1. Install [Git](https://git-scm.com/downloads)
 1. Install [Visual Studio Code](https://code.visualstudio.com)
 1. Install [asdf](https://asdf-vm.com) using Homebrew
