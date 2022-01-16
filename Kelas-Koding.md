@@ -26,7 +26,7 @@ sudo xcode-select --install
 ### Linux (Ubuntu)
 
 1. Install zsh dan [Oh My Zsh](https://ohmyz.sh) opsional tapi sangat direkomendasikan
-1. Install [Homebrew](https://brew.sh/) di Ubuntu (WSL2)
+1. Install [Homebrew](https://brew.sh/)
 1. Install `build-essential`
 
 ```
