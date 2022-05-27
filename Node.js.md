@@ -23,6 +23,21 @@ Berikut adalah langkah yang harus dilakukan untuk menginstall Node.js. Ada beber
    ```bash
    asdf plugin add java
    ```
+1. Set `JAVA_HOME` di shell initialization `$HOME/.bashrc` atau di `$HOME/.zshrc`
+
+   Jika menggunakan `bash`:
+   ```
+   . ~/.asdf/plugins/java/set-java-home.bash
+   ```
+
+   Jika menggunakan `zsh`:
+   ```
+   . ~/.asdf/plugins/java/set-java-home.zsh
+   ```
+1. Untuk pengguna macOS, tambahkan baris dibawah ini kedalam `$HOME/.asdfrc`
+   ```
+   java_macos_integration_enable = yes
+   ```
 
 ## Install Node.js
 
