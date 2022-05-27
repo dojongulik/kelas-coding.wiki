@@ -53,3 +53,7 @@ Berikut adalah langkah yang harus dilakukan untuk menginstall Node.js. Ada beber
    ```
    asdf global nodejs 16.13.2
    ```
+1. Set versi NodeJS untuk project (jalankan di root folder project tersebut)
+   ```
+   asdf local nodejs 16.13.2
+   ```
