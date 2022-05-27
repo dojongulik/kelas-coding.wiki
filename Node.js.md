@@ -6,6 +6,10 @@ Berikut adalah langkah yang harus dilakukan untuk menginstall Node.js. Ada beber
    ```bash
    asdf plugin add nodejs
    ```
+1. Tambahkan baris dibawah ini kedalam `$HOME/.asdfrc` sehingga `asdf` akan kompatible dengan project yang masih menggunakan `.nvmrc`
+   ```
+   legacy_version_file = yes
+   ```
 1. Install `asdf-python` compile requirements
    ```bash
    sudo apt-get update;
